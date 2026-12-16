@@ -8,7 +8,7 @@
 
 ## About Me
 
-Hi, I'm Joao. I'm an AI engineer at **DavidAI** and a Software Engineering student at Utah Valley University.
+Hi, I'm Joao. I'm an AI engineer at **DavidAI**
 
 Most of my work is building AI agents that help real people, like patients calling their clinic or support teams answering customers. I care a lot about agents being honest about what they did, and I love the moment a tool quietly saves someone an afternoon.
 
